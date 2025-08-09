@@ -1,0 +1,9 @@
+{
+  "files": [
+    "app.py",
+    "requirements.txt",
+    "README.md",
+    ".streamlit/secrets.toml"
+  ],
+  "note": "Verified build with all requested features."
+}
